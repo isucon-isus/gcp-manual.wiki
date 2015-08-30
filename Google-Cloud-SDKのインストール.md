@@ -26,4 +26,4 @@
 4. `gcloud config set project`コマンドにより，適当なプロジェクトを選択します．
    プロジェクト名は，[Google Developers Console](https://console.developers.google.com)の上部で確認できます．
    ![プロジェクト名の位置](https://github.com/isucon-isus/gcp-manual/wiki/images/gcloud-config-set-project.png)
-5. おめでとうございます．`gcloud`コマンドが使えるようになりました．
+5. おめでとうございます．`gcloud`コマンドが使えるようになりました！

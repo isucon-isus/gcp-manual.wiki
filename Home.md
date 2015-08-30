@@ -1,1 +1,1 @@
-Welcome to the gcp-manual wiki!
+1. [[Google Cloud SDKのインストール]]

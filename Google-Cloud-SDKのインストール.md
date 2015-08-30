@@ -14,6 +14,7 @@
    Saved Application Default Credentials.
 
    You are now logged in as [umireon@example.com].
+4. おめでとうございます．`gcloud`コマンドが使えるようになりました．
    Your current project is [some-project].  You can change this setting by running:
    $ gcloud config set project PROJECT_ID
 
